@@ -1,0 +1,5 @@
+package org.example;
+
+public class Cal {
+    int getSum(int a, int b) {
+                return a + b;}}
